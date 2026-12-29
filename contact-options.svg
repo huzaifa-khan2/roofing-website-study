@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="736" viewBox="0 0 1200 736" role="img" aria-labelledby="t d">
+<title id="t">How often did a roofing homepage offer both a call link and a form?</title>
+<desc id="d">Of 1,689 homepages with a call link, 920 lacked a detected form with phone and email fields in initial HTML. Each market sample contains 500 pages.</desc>
+<rect width="1200" height="736" fill="#fbfaf5"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#08383b">
+<text x="48" y="52" font-size="18" font-weight="700" text-anchor="start" fill="#346264">ZAFENT   /   ROOFING WEBSITE STUDY                                   28 DEC 2026</text>
+<text x="48" y="116" font-size="43" font-weight="700" text-anchor="start" fill="#08383b">Which homepages offered a call link and a form?</text>
+<text x="48" y="159" font-size="25" font-weight="400" text-anchor="start" fill="#08383b">Of 1,689 pages with a call link, 920 (54.5%) had no matching form in the initial HTML.</text>
+<rect x="48" y="206" width="19" height="19" rx="3" fill="#104f50"/>
+<text x="77" y="222" font-size="21" font-weight="700" text-anchor="start" fill="#08383b">Call link + matching form</text>
+<rect x="425" y="206" width="19" height="19" rx="3" fill="#ff924d"/>
+<text x="454" y="222" font-size="21" font-weight="700" text-anchor="start" fill="#08383b">Call link, no matching form</text>
+<rect x="849" y="206" width="19" height="19" rx="3" fill="#cfdfdc"/>
+<text x="878" y="222" font-size="21" font-weight="700" text-anchor="start" fill="#08383b">No call link</text>
+<text x="48" y="297" font-size="23" font-weight="700" text-anchor="start" fill="#08383b">United States</text>
+<rect x="275.00" y="263" width="366.76" height="53" fill="#104f50"/>
+<text x="458.38" y="298" font-size="22" font-weight="700" text-anchor="middle" fill="white">212</text>
+<rect x="641.76" y="263" width="418.66" height="53" fill="#ff924d"/>
+<text x="851.09" y="298" font-size="22" font-weight="700" text-anchor="middle" fill="#102e32">242</text>
+<rect x="1060.42" y="263" width="79.58" height="53" fill="#cfdfdc"/>
+<text x="1100.21" y="298" font-size="22" font-weight="700" text-anchor="middle" fill="#102e32">46</text>
+<text x="48" y="373" font-size="23" font-weight="700" text-anchor="start" fill="#08383b">United Kingdom</text>
+<rect x="275.00" y="339" width="287.18" height="53" fill="#104f50"/>
+<text x="418.59" y="374" font-size="22" font-weight="700" text-anchor="middle" fill="white">166</text>
+<rect x="562.18" y="339" width="422.12" height="53" fill="#ff924d"/>
+<text x="773.24" y="374" font-size="22" font-weight="700" text-anchor="middle" fill="#102e32">244</text>
+<rect x="984.30" y="339" width="155.70" height="53" fill="#cfdfdc"/>
+<text x="1062.15" y="374" font-size="22" font-weight="700" text-anchor="middle" fill="#102e32">90</text>
+<text x="48" y="449" font-size="23" font-weight="700" text-anchor="start" fill="#08383b">Canada</text>
+<rect x="275.00" y="415" width="287.18" height="53" fill="#104f50"/>
+<text x="418.59" y="450" font-size="22" font-weight="700" text-anchor="middle" fill="white">166</text>
+<rect x="562.18" y="415" width="406.55" height="53" fill="#ff924d"/>
+<text x="765.46" y="450" font-size="22" font-weight="700" text-anchor="middle" fill="#102e32">235</text>
+<rect x="968.73" y="415" width="171.27" height="53" fill="#cfdfdc"/>
+<text x="1054.37" y="450" font-size="22" font-weight="700" text-anchor="middle" fill="#102e32">99</text>
+<text x="48" y="525" font-size="23" font-weight="700" text-anchor="start" fill="#08383b">Australia</text>
+<rect x="275.00" y="491" width="389.25" height="53" fill="#104f50"/>
+<text x="469.62" y="526" font-size="22" font-weight="700" text-anchor="middle" fill="white">225</text>
+<rect x="664.25" y="491" width="344.27" height="53" fill="#ff924d"/>
+<text x="836.38" y="526" font-size="22" font-weight="700" text-anchor="middle" fill="#102e32">199</text>
+<rect x="1008.52" y="491" width="131.48" height="53" fill="#cfdfdc"/>
+<text x="1074.26" y="526" font-size="22" font-weight="700" text-anchor="middle" fill="#102e32">76</text>
+<text x="48" y="599" font-size="21" font-weight="400" text-anchor="start" fill="#08383b">Each bar represents 500 sampled homepages. A matching form has phone and email fields.</text>
+<text x="48" y="636" font-size="20" font-weight="400" text-anchor="start" fill="#08383b">Widgets may load later. Sampling differed by market. The counts cannot establish response rates.</text>
+<text x="48" y="697" font-size="20" font-weight="700" text-anchor="start" fill="#346264">Source   Zafent Research     /     zafent.com/research/roofing-websites-by-country/</text>
+</g>
+</svg>
