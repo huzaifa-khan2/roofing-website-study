@@ -20,9 +20,27 @@ Each row in the CSV represents one sampled homepage on 28 December 2026. A call 
 
 A page in the second column of counts could still offer a contact page, a booking widget, email, text or a shorter form. The test could miss elements added later by JavaScript and could count a form intended for another purpose. No calls or enquiries were placed. The results cannot establish missed leads, conversion rates, response times or revenue.
 
-## Reproduce the table and chart
+## Could a homeowner start a written enquiry?
 
-Run `python3 verify.py` with Python 3.9 or newer from this directory. The script checks the published CSV fingerprint, column names, row IDs, binary values and market sizes. It recomputes the table from the rows and compares the re-created SVG with the committed chart. It uses only the standard library and makes no network requests.
+Picture a homeowner who spots a leak after the office closes. A call button is easy to find, but can they start a written enquiry from the same page?
+
+Of the 920 homepages with a call link and no matching form, **523 had an email or SMS link**. The other **397 had neither link**. Those 397 represent **23.5% of the 1,689 homepages with a call link**. The distinction matters when estimating how many pages offer another way to get in touch.
+
+| Country report and sample method | Call link, no matching form | Email or SMS link present | Neither link detected | Neither as % of the first count |
+| --- | ---: | ---: | ---: | ---: |
+| [United States](https://zafent.com/research/us-roofing-website-study/) | 242 | 105 | 137 | 56.6% |
+| [United Kingdom](https://zafent.com/research/uk-roofing-website-study/) | 244 | 166 | 78 | 32.0% |
+| [Canada](https://zafent.com/research/ca-roofing-website-study/) | 235 | 138 | 97 | 41.3% |
+| [Australia](https://zafent.com/research/au-roofing-website-study/) | 199 | 114 | 85 | 42.7% |
+| **All four samples** | **920** | **523** | **397** | **43.2%** |
+
+This analysis uses the same four fields across all samples. We counted each page once, even if it offered both email and SMS. A printed address, WhatsApp, a shorter form, live chat or a contact page could still give the homeowner a way to write. The figures describe the initial HTML only. The samples were selected differently, so country percentages should not be treated as national rankings.
+
+**For roofing teams.** Open your homepage on a phone after closing time. Without dialing, try to describe a leak, add a photo and find out when to expect a reply. Record which step first requires a call. This practical test goes beyond what a scan of HTML can measure.
+
+## Reproduce the tables and chart
+
+Run `python3 verify.py` with Python 3.9 or newer from this directory. The script checks the published CSV fingerprint, column names, row IDs, binary values and market sizes. It recomputes both tables from the rows and compares the re-created SVG with the committed chart. It uses only the standard library and makes no network requests.
 
 Run `python3 verify.py --write` to regenerate the chart. This reproduces the analysis of the released observations. It does not re-crawl the original sites.
 

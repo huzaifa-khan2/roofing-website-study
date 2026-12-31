@@ -45,6 +45,12 @@ def summarize(rows):
     return (counts["1", "1"], counts["1", "0"], counts["0", "1"], counts["0", "0"])
 
 
+def written_options(rows):
+    eligible = [r for r in rows if r["call_link"] == "1" and r["dual_form"] == "0"]
+    any_link = sum(r["email_link"] == "1" or r["sms_link"] == "1" for r in eligible)
+    return len(eligible), any_link, len(eligible) - any_link
+
+
 def chart(groups):
     both, call, form, neither = groups["All"]
     n = both + call
@@ -95,6 +101,17 @@ def main():
     a, b, _, _ = groups["All"]
     print(f"Among pages with phone links: {b}/{a+b} = {b/(a+b):.1%} lacked a matching form")
     print(f"Among all pages: {b}/{len(rows)} = {b/len(rows):.1%} had a phone link and no matching form")
+    expected = {"US": (242, 105, 137), "UK": (244, 166, 78), "CA": (235, 138, 97),
+                "AU": (199, 114, 85), "All": (920, 523, 397)}
+    print("Market  Call without form  Email or SMS  Neither  Neither share")
+    for code, check in expected.items():
+        sample = rows if code == "All" else [r for r in rows if r["market"] == code]
+        n, linked, neither = written_options(sample)
+        require((n, linked, neither) == check and n == groups[code][1],
+                f"Written contact figures changed for {code}")
+        print(f"{code:6} {n:18} {linked:13} {neither:8} {neither/n:13.1%}")
+    gap = written_options(rows)[2]
+    print(f"Call link without a matching form, email or SMS link: {gap}/{a+b} = {gap/(a+b):.1%} of call-linked pages")
     fig = chart(groups)
     if args.write:
         FIGURE.write_text(fig, encoding="utf-8")
